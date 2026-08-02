@@ -16,6 +16,8 @@ The system tracks people and chairs in real time and uses a **Finite State Machi
 
 # Project Overview
 
+(Vietnamese version: ![Vietnamese Project overview](./BKAS.pptx)
+
 This project explores real-time **multi-object tracking and identity fusion** for smart environment monitoring such as offices, classrooms, and labs.
 
 It combines:
