@@ -166,7 +166,7 @@ EMPTY → OCCUPIED → AWAY
 ---
 
 # Author
-- TA Nguyễn Duy Tân (supervisor)
+- TA Nguyễn Duy Tân (mentor)
 - Nguyễn Trần Đức Hoàng
 - Đặng Khánh Linh
 - Trần Nguyễn Đức Hưng
